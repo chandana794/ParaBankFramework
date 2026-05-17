@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 11 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-LoginSuite" class="navigator-link">
+              <span class="suite-name border-failed">LoginSuite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-LoginSuite" class="navigator-link ">
+                    <span>C:\Users\pvijayku\eclipse-workspace\ParaBank\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-LoginSuite" class="navigator-link ">
+                    <span class="test-stats">2 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-LoginSuite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-LoginSuite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-LoginSuite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-LoginSuite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-LoginSuite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">11 methods, 11 failed,   </span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-LoginSuite" class="hide-methods failed suite-LoginSuite"> (hide)</a> <!-- hide-methods failed suite-LoginSuite -->
+                      <a href="#" panel-name="suite-LoginSuite" class="show-methods failed suite-LoginSuite"> (show)</a> <!-- show-methods failed suite-LoginSuite -->
+                    </span>
+                    <div class="method-list-content failed suite-LoginSuite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-LoginSuite" title="tests.LoginTest" class="method navigator-link" hash-for-method="LoginWithPasswordOnly(9, Login with password only_04, Chandu@12, PASS)">LoginWithPasswordOnly(9, Login with password only_04, Chandu@12, PASS)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-LoginSuite" title="tests.LoginTest" class="method navigator-link" hash-for-method="LoginWithPasswordOnly(8, Login with password only_03,  Chandu@12 , PASS)">LoginWithPasswordOnly(8, Login with password only_03,  Chandu@12 , PASS)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-LoginSuite" title="tests.LoginTest" class="method navigator-link" hash-for-method="LoginWithPasswordOnly(6, Login with password only_01, Chandu@12, PASS)">LoginWithPasswordOnly(6, Login with password only_01, Chandu@12, PASS)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-LoginSuite" title="tests.LoginTest" class="method navigator-link" hash-for-method="LoginWithPasswordOnly(7, Login with password only_02, chandu@12, PASS)">LoginWithPasswordOnly(7, Login with password only_02, chandu@12, PASS)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-LoginSuite" title="tests.LoginTest" class="method navigator-link" hash-for-method="LoginWithPasswordOnly(10, , , PASS)">LoginWithPasswordOnly(10, , , PASS)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-LoginSuite" title="tests.LoginTest" class="method navigator-link" hash-for-method="LoginWithUserNameOnly(4, Login with username only_03,  Chandana , )">LoginWithUserNameOnly(4, Login with username only_03,  Chandana , )</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-LoginSuite" title="tests.LoginTest" class="method navigator-link" hash-for-method="LoginWithUserNameOnly(3, Login with username only_02, Chanda, )">LoginWithUserNameOnly(3, Login with username only_02, Chanda, )</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-LoginSuite" title="tests.LoginTest" class="method navigator-link" hash-for-method="LoginWithUserNameOnly(2, Login with username only_01, Chandana, )">LoginWithUserNameOnly(2, Login with username only_01, Chandana, )</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-LoginSuite" title="tests.LoginTest" class="method navigator-link" hash-for-method="LoginWithUserNameOnly(5, Login with username only_04, &quot;Chandana&quot;, )">LoginWithUserNameOnly(5, Login with username only_04, "Chandana", )</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-LoginSuite" title="tests.LoginTest" class="method navigator-link" hash-for-method="LoginWithWrongPassword">LoginWithWrongPassword</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-LoginSuite" title="tests.LoginTest" class="method navigator-link" hash-for-method="LoginWithWrongUserName">LoginWithWrongUserName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-LoginSuite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-LoginSuite" class="panel LoginSuite">
+          <div class="suite-LoginSuite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginWithPasswordOnly(9, Login with password only_04, Chandu@12, PASS)">
+                  </a> <!-- LoginWithPasswordOnly(9, Login with password only_04, Chandu@12, PASS) -->
+                  <span class="method-name">LoginWithPasswordOnly</span>
+                  <span class="parameters">(9,Login with password only_04,Chandu@12,PASS)</span>
+                  <div class="stack-trace">java.io.FileNotFoundException: C:\Users\pvijayku\Documents\ParaBank.xlsx (The process cannot access the file because it is being used by another process)
+	at java.base/java.io.FileOutputStream.open0(Native Method)
+	at java.base/java.io.FileOutputStream.open(FileOutputStream.java:293)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:235)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:123)
+	at Util.DataRead.Excelwrite(DataRead.java:63)
+	at tests.LoginTest.LoginWithPasswordOnly(LoginTest.java:64)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 9 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginWithPasswordOnly(8, Login with password only_03,  Chandu@12 , PASS)">
+                  </a> <!-- LoginWithPasswordOnly(8, Login with password only_03,  Chandu@12 , PASS) -->
+                  <span class="method-name">LoginWithPasswordOnly</span>
+                  <span class="parameters">(8,Login with password only_03, Chandu@12 ,PASS)</span>
+                  <div class="stack-trace">java.io.FileNotFoundException: C:\Users\pvijayku\Documents\ParaBank.xlsx (The process cannot access the file because it is being used by another process)
+	at java.base/java.io.FileOutputStream.open0(Native Method)
+	at java.base/java.io.FileOutputStream.open(FileOutputStream.java:293)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:235)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:123)
+	at Util.DataRead.Excelwrite(DataRead.java:63)
+	at tests.LoginTest.LoginWithPasswordOnly(LoginTest.java:64)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 9 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginWithPasswordOnly(6, Login with password only_01, Chandu@12, PASS)">
+                  </a> <!-- LoginWithPasswordOnly(6, Login with password only_01, Chandu@12, PASS) -->
+                  <span class="method-name">LoginWithPasswordOnly</span>
+                  <span class="parameters">(6,Login with password only_01,Chandu@12,PASS)</span>
+                  <div class="stack-trace">java.io.FileNotFoundException: C:\Users\pvijayku\Documents\ParaBank.xlsx (The process cannot access the file because it is being used by another process)
+	at java.base/java.io.FileOutputStream.open0(Native Method)
+	at java.base/java.io.FileOutputStream.open(FileOutputStream.java:293)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:235)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:123)
+	at Util.DataRead.Excelwrite(DataRead.java:63)
+	at tests.LoginTest.LoginWithPasswordOnly(LoginTest.java:64)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 9 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginWithPasswordOnly(7, Login with password only_02, chandu@12, PASS)">
+                  </a> <!-- LoginWithPasswordOnly(7, Login with password only_02, chandu@12, PASS) -->
+                  <span class="method-name">LoginWithPasswordOnly</span>
+                  <span class="parameters">(7,Login with password only_02,chandu@12,PASS)</span>
+                  <div class="stack-trace">java.io.FileNotFoundException: C:\Users\pvijayku\Documents\ParaBank.xlsx (The process cannot access the file because it is being used by another process)
+	at java.base/java.io.FileOutputStream.open0(Native Method)
+	at java.base/java.io.FileOutputStream.open(FileOutputStream.java:293)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:235)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:123)
+	at Util.DataRead.Excelwrite(DataRead.java:63)
+	at tests.LoginTest.LoginWithPasswordOnly(LoginTest.java:64)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 9 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginWithPasswordOnly(10, , , PASS)">
+                  </a> <!-- LoginWithPasswordOnly(10, , , PASS) -->
+                  <span class="method-name">LoginWithPasswordOnly</span>
+                  <span class="parameters">(10,,,PASS)</span>
+                  <div class="stack-trace">java.io.FileNotFoundException: C:\Users\pvijayku\Documents\ParaBank.xlsx (The process cannot access the file because it is being used by another process)
+	at java.base/java.io.FileOutputStream.open0(Native Method)
+	at java.base/java.io.FileOutputStream.open(FileOutputStream.java:293)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:235)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:123)
+	at Util.DataRead.Excelwrite(DataRead.java:63)
+	at tests.LoginTest.LoginWithPasswordOnly(LoginTest.java:64)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 9 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginWithUserNameOnly(4, Login with username only_03,  Chandana , )">
+                  </a> <!-- LoginWithUserNameOnly(4, Login with username only_03,  Chandana , ) -->
+                  <span class="method-name">LoginWithUserNameOnly</span>
+                  <span class="parameters">(4,Login with username only_03, Chandana ,)</span>
+                  <div class="stack-trace">java.io.FileNotFoundException: C:\Users\pvijayku\Documents\ParaBank.xlsx (The process cannot access the file because it is being used by another process)
+	at java.base/java.io.FileOutputStream.open0(Native Method)
+	at java.base/java.io.FileOutputStream.open(FileOutputStream.java:293)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:235)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:123)
+	at Util.DataRead.Excelwrite(DataRead.java:63)
+	at tests.LoginTest.LoginWithUserNameOnly(LoginTest.java:46)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 9 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginWithUserNameOnly(3, Login with username only_02, Chanda, )">
+                  </a> <!-- LoginWithUserNameOnly(3, Login with username only_02, Chanda, ) -->
+                  <span class="method-name">LoginWithUserNameOnly</span>
+                  <span class="parameters">(3,Login with username only_02,Chanda,)</span>
+                  <div class="stack-trace">java.io.FileNotFoundException: C:\Users\pvijayku\Documents\ParaBank.xlsx (The process cannot access the file because it is being used by another process)
+	at java.base/java.io.FileOutputStream.open0(Native Method)
+	at java.base/java.io.FileOutputStream.open(FileOutputStream.java:293)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:235)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:123)
+	at Util.DataRead.Excelwrite(DataRead.java:63)
+	at tests.LoginTest.LoginWithUserNameOnly(LoginTest.java:46)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 9 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginWithUserNameOnly(2, Login with username only_01, Chandana, )">
+                  </a> <!-- LoginWithUserNameOnly(2, Login with username only_01, Chandana, ) -->
+                  <span class="method-name">LoginWithUserNameOnly</span>
+                  <span class="parameters">(2,Login with username only_01,Chandana,)</span>
+                  <div class="stack-trace">java.io.FileNotFoundException: C:\Users\pvijayku\Documents\ParaBank.xlsx (The process cannot access the file because it is being used by another process)
+	at java.base/java.io.FileOutputStream.open0(Native Method)
+	at java.base/java.io.FileOutputStream.open(FileOutputStream.java:293)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:235)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:123)
+	at Util.DataRead.Excelwrite(DataRead.java:63)
+	at tests.LoginTest.LoginWithUserNameOnly(LoginTest.java:46)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 9 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginWithUserNameOnly(5, Login with username only_04, &quot;Chandana&quot;, )">
+                  </a> <!-- LoginWithUserNameOnly(5, Login with username only_04, "Chandana", ) -->
+                  <span class="method-name">LoginWithUserNameOnly</span>
+                  <span class="parameters">(5,Login with username only_04,"Chandana",)</span>
+                  <div class="stack-trace">java.io.FileNotFoundException: C:\Users\pvijayku\Documents\ParaBank.xlsx (The process cannot access the file because it is being used by another process)
+	at java.base/java.io.FileOutputStream.open0(Native Method)
+	at java.base/java.io.FileOutputStream.open(FileOutputStream.java:293)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:235)
+	at java.base/java.io.FileOutputStream.&lt;init&gt;(FileOutputStream.java:123)
+	at Util.DataRead.Excelwrite(DataRead.java:63)
+	at tests.LoginTest.LoginWithUserNameOnly(LoginTest.java:46)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+... Removed 9 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginWithWrongPassword">
+                  </a> <!-- LoginWithWrongPassword -->
+                  <span class="method-name">LoginWithWrongPassword</span>
+                  <div class="stack-trace">java.lang.AssertionError: expected [The username and password could not be verified.] but found [An internal error has occurred and has been logged.]
+	at tests.LoginTest.LoginWithWrongPassword(LoginTest.java:87)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginWithWrongUserName">
+                  </a> <!-- LoginWithWrongUserName -->
+                  <span class="method-name">LoginWithWrongUserName</span>
+                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
+	expected [The username and password could not be verified.] but found [An internal error has occurred and has been logged.]
+	at tests.LoginTest.LoginWithWrongUserName(LoginTest.java:77)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 29 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-LoginSuite-class-failed -->
+        </div> <!-- panel LoginSuite -->
+        <div panel-name="test-xml-LoginSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\pvijayku\eclipse-workspace\ParaBank\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite thread-count=&quot;4&quot; name=&quot;LoginSuite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;Util.TestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;4&quot; name=&quot;Logintest&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.LoginTest&quot;&gt;
+        &lt;methods&gt;
+          &lt;include name=&quot;LoginWithUserNameOnly&quot;/&gt;
+          &lt;include name=&quot;LoginWithPasswordOnly&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- tests.LoginTest --&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Logintest --&gt;
+  &lt;test thread-count=&quot;4&quot; name=&quot;2ndLogintest&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.LoginTest&quot;&gt;
+        &lt;methods&gt;
+          &lt;include name=&quot;LoginWithWrongUserName&quot;/&gt;
+          &lt;include name=&quot;LoginWithWrongPassword&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- tests.LoginTest --&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- 2ndLogintest --&gt;
+&lt;/suite&gt; &lt;!-- LoginSuite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-LoginSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for LoginSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Logintest (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">2ndLogintest (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-LoginSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for LoginSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-LoginSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for LoginSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_LoginSuite');
+function tableData_LoginSuite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(11);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'LoginWithPasswordOnly')
+data.setCell(0, 2, 'tests.LoginTest')
+data.setCell(0, 3, 3650);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'LoginWithPasswordOnly')
+data.setCell(1, 2, 'tests.LoginTest')
+data.setCell(1, 3, 3335);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'LoginWithUserNameOnly')
+data.setCell(2, 2, 'tests.LoginTest')
+data.setCell(2, 3, 2810);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'LoginWithPasswordOnly')
+data.setCell(3, 2, 'tests.LoginTest')
+data.setCell(3, 3, 2598);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'LoginWithPasswordOnly')
+data.setCell(4, 2, 'tests.LoginTest')
+data.setCell(4, 3, 1922);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'LoginWithPasswordOnly')
+data.setCell(5, 2, 'tests.LoginTest')
+data.setCell(5, 3, 1463);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'LoginWithUserNameOnly')
+data.setCell(6, 2, 'tests.LoginTest')
+data.setCell(6, 3, 1293);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'LoginWithUserNameOnly')
+data.setCell(7, 2, 'tests.LoginTest')
+data.setCell(7, 3, 910);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'LoginWithUserNameOnly')
+data.setCell(8, 2, 'tests.LoginTest')
+data.setCell(8, 3, 667);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'LoginWithWrongPassword')
+data.setCell(9, 2, 'tests.LoginTest')
+data.setCell(9, 3, 586);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'LoginWithWrongUserName')
+data.setCell(10, 2, 'tests.LoginTest')
+data.setCell(10, 3, 584);
+window.suiteTableData['LoginSuite']= { tableData: data, tableDiv: 'times-div-LoginSuite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 19 seconds</span>
+              <div id="times-div-LoginSuite">
+              </div> <!-- times-div-LoginSuite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-LoginSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for LoginSuite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-LoginSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">12 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.LoginTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LoginWithWrongPassword</span>
+                <br/>
+                <span class="ignored-method-name">LoginWithUserNameOnly</span>
+                <br/>
+                <span class="ignored-method-name">LoginWithWrongUserNameAndPasswordOnly</span>
+                <br/>
+                <span class="ignored-method-name">LoginWithRightUserNameAndPasswordOnly</span>
+                <br/>
+                <span class="ignored-method-name">LoginWithUnregisteredUserNameAndPassword</span>
+                <br/>
+                <span class="ignored-method-name">LoginWithPasswordOnly</span>
+                <br/>
+                <span class="ignored-method-name">LoginWithUnregisteredUserNameAndPassword</span>
+                <br/>
+                <span class="ignored-method-name">LoginWithWrongUserName</span>
+                <br/>
+                <span class="ignored-method-name">LoginWithNoUserNamePassword</span>
+                <br/>
+                <span class="ignored-method-name">LoginWithWrongUserNameAndPasswordOnly</span>
+                <br/>
+                <span class="ignored-method-name">LoginWithNoUserNamePassword</span>
+                <br/>
+                <span class="ignored-method-name">LoginWithRightUserNameAndPasswordOnly</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-LoginSuite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">InitilizeObjects</span>
+                <span class="method-start">24476 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">LoginWithUserNameOnly(2, Login with username only_01, Chandana, )</span>
+                <span class="method-start">24508 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">25226 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">InitilizeObjects</span>
+                <span class="method-start">32105 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">LoginWithUserNameOnly(5, Login with username only_04, "Chandana", )</span>
+                <span class="method-start">32107 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">InitilizeObjects</span>
+                <span class="method-start">33369 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">LoginWithUserNameOnly(3, Login with username only_02, Chanda, )</span>
+                <span class="method-start">33380 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">InitilizeObjects</span>
+                <span class="method-start">33390 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">LoginWithUserNameOnly(4, Login with username only_03,  Chandana , )</span>
+                <span class="method-start">33392 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">34338 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">34717 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">34944 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">35143 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">35143 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">35144 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">35144 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">35144 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">InitilizeObjects</span>
+                <span class="method-start">67368 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">LoginWithPasswordOnly(6, Login with password only_01, Chandu@12, PASS)</span>
+                <span class="method-start">67369 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">InitilizeObjects</span>
+                <span class="method-start">67725 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">LoginWithPasswordOnly(10, , , PASS)</span>
+                <span class="method-start">67726 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">InitilizeObjects</span>
+                <span class="method-start">68386 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">LoginWithPasswordOnly(7, Login with password only_02, chandu@12, PASS)</span>
+                <span class="method-start">68388 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">InitilizeObjects</span>
+                <span class="method-start">68869 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">LoginWithPasswordOnly(8, Login with password only_03,  Chandu@12 , PASS)</span>
+                <span class="method-start">68873 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">InitilizeObjects</span>
+                <span class="method-start">69212 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">LoginWithPasswordOnly(9, Login with password only_04, Chandu@12, PASS)</span>
+                <span class="method-start">69213 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">70416 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">71082 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">71177 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">71206 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">71261 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">72612 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">InitilizeObjects</span>
+                <span class="method-start">96376 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">LoginWithWrongUserName</span>
+                <span class="method-start">96377 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">96963 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">97110 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">InitilizeObjects</span>
+                <span class="method-start">120607 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">LoginWithWrongPassword</span>
+                <span class="method-start">120607 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">121195 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

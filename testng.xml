@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="LoginSuite" thread-count="4">
+ <listeners>
+        <listener class-name="Util.TestListener" />
+    </listeners>
+  <test name="Logintest">
+    <classes>
+      <class name="tests.LoginTest"> 
+      <methods>
+      <include name="LoginWithUserNameOnly"/>
+      <include name="LoginWithPasswordOnly"/>
+      </methods>
+      </class>
+    </classes>
+  </test>
+  <test name="2ndLogintest">
+    <classes>
+      <class name="tests.LoginTest"> 
+      <methods>
+      <include name="LoginWithWrongUserName"/>
+      <include name="LoginWithWrongPassword"/>
+      </methods>
+      </class>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
