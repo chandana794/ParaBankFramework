@@ -129,6 +129,14 @@ public class LoginTest extends BaseClass{
 		}
 	
 	}
+    public void forgotlogininfo()
+    {
+    	LP.forgotpassword();
+    }
+    public void userRegister()
+    {
+    	LP.register();
+    }
  //   @Test()
 //    public void ForGotPassword()
 //	{

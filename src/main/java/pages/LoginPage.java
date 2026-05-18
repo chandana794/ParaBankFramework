@@ -23,7 +23,10 @@ public class LoginPage {
 	WebElement unregisteredUserLoginError;
 	@FindBy(xpath="//p[@class='error']")
 	WebElement incorrectLoginError;
-	
+	@FindBy(xpath="//a[text()='Forgot login info?']")
+	WebElement forgotpassword;
+	@FindBy(xpath ="//a[text()='Register']")
+	WebElement UserRegister;
 	
 	WebDriver driver;
 	
@@ -73,7 +76,14 @@ public class LoginPage {
 		
 	}
 	
-	
+	public void forgotpassword()
+	{
+		forgotpassword.click();
+	}
+	public void register()
+	{
+		UserRegister.click();
+	}
 }
 
 
