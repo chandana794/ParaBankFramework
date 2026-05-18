@@ -24,7 +24,7 @@ public class LoginPage {
 	@FindBy(xpath="//p[@class='error']")
 	WebElement incorrectLoginError;
 	@FindBy(xpath="//a[text()='Forgot login info?']")
-	WebElement forgotpassword;
+	WebElement ForgotPassword;
 	@FindBy(xpath ="//a[text()='Register']")
 	WebElement UserRegister;
 	
@@ -78,7 +78,7 @@ public class LoginPage {
 	
 	public void forgotpassword()
 	{
-		forgotpassword.click();
+		ForgotPassword.click();
 	}
 	public void register()
 	{
